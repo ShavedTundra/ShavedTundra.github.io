@@ -1,6 +1,6 @@
 # shavedtundra.github.io
 
-Site personnel de Paul Le Bras — développeur web freelance.
+Site personnel de Paul Le Bras — ingénieur, data scientist et data engineer.
 
 Racine de domaine hébergée sur GitHub Pages : https://shavedtundra.github.io
 
